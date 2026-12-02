@@ -1,0 +1,426 @@
+[
+ {
+  "id": "T1-irrigated-land",
+  "themeId": 1,
+  "en": "Percentage of irrigated land in the GP",
+  "official": true,
+  "sourceId": "antyodaya",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of farm land irrigated"
+ },
+ {
+  "id": "T1-shg-membership",
+  "themeId": 1,
+  "en": "Share of households with a member in a self-help group",
+  "official": false,
+  "sourceId": "nrlm",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of households"
+ },
+ {
+  "id": "T1-livelihood-training",
+  "themeId": 1,
+  "en": "Youth trained in a livelihood skill this year",
+  "official": false,
+  "sourceId": "nrlm",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of target"
+ },
+ {
+  "id": "T1-pmay-houses",
+  "themeId": 1,
+  "en": "Sanctioned rural houses completed",
+  "official": false,
+  "sourceId": "pmayg",
+  "module": "/assets",
+  "raw": "pct",
+  "unit": "of sanctioned houses"
+ },
+ {
+  "id": "T1-farm-advisory",
+  "themeId": 1,
+  "en": "Farmers covered by field observation and pest advisories",
+  "official": false,
+  "sourceId": "field_baseline",
+  "module": "/environment",
+  "raw": "pct",
+  "unit": "of farm households"
+ },
+ {
+  "id": "T2-institutional-deliveries",
+  "themeId": 2,
+  "en": "Institutional deliveries share",
+  "official": false,
+  "sourceId": "hmis",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of births"
+ },
+ {
+  "id": "T2-full-immunisation",
+  "themeId": 2,
+  "en": "Children fully immunised by age one",
+  "official": false,
+  "sourceId": "hmis",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of children"
+ },
+ {
+  "id": "T2-hwc-functional",
+  "themeId": 2,
+  "en": "Health sub-centre functional with power and water",
+  "official": false,
+  "sourceId": "antyodaya",
+  "module": "/assets",
+  "raw": "yesno"
+ },
+ {
+  "id": "T2-vhsnc-meetings",
+  "themeId": 2,
+  "en": "Village Health, Sanitation and Nutrition Committee meetings held",
+  "official": false,
+  "sourceId": "gp_records",
+  "module": "/sabha",
+  "raw": "count",
+  "total": 12,
+  "unit": "monthly meetings"
+ },
+ {
+  "id": "T2-ayushman-cards",
+  "themeId": 2,
+  "en": "Eligible people with an Ayushman Bharat card",
+  "official": false,
+  "sourceId": "hmis",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of eligible people"
+ },
+ {
+  "id": "T3-birth-registration",
+  "themeId": 3,
+  "en": "Percentage of children whose birth has been registered",
+  "official": true,
+  "sourceId": "crs",
+  "module": "/sabha",
+  "raw": "pct",
+  "unit": "of births"
+ },
+ {
+  "id": "T3-anganwadi-facilities",
+  "themeId": 3,
+  "en": "Anganwadi centres with drinking water and toilets",
+  "official": false,
+  "sourceId": "icds",
+  "module": "/assets",
+  "raw": "count",
+  "total": 9,
+  "unit": "centres"
+ },
+ {
+  "id": "T3-school-enrolment",
+  "themeId": 3,
+  "en": "Children aged 6 to 14 enrolled in school",
+  "official": false,
+  "sourceId": "antyodaya",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of children"
+ },
+ {
+  "id": "T3-child-sabha",
+  "themeId": 3,
+  "en": "Bal Sabha (children's meeting) held this year",
+  "official": false,
+  "sourceId": "gp_records",
+  "module": "/sabha",
+  "raw": "yesno"
+ },
+ {
+  "id": "T3-malnutrition-tracking",
+  "themeId": 3,
+  "en": "Children under five weighed every month",
+  "official": false,
+  "sourceId": "icds",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of children"
+ },
+ {
+  "id": "T4-water-budgeting",
+  "themeId": 4,
+  "en": "Whether the Panchayat does water budgeting",
+  "official": true,
+  "sourceId": "gp_records",
+  "module": "/environment",
+  "raw": "yesno"
+ },
+ {
+  "id": "T4-ftk-testing",
+  "themeId": 4,
+  "en": "Drinking water quality tested by Field Testing Kit (FTK)",
+  "official": true,
+  "sourceId": "jjm",
+  "module": "/environment",
+  "raw": "count",
+  "total": 11,
+  "unit": "sources tested"
+ },
+ {
+  "id": "T4-water-maintenance",
+  "themeId": 4,
+  "en": "Maintenance of drinking water by the GP",
+  "official": true,
+  "sourceId": "gp_records",
+  "module": "/assets",
+  "raw": "pct",
+  "unit": "of water assets maintained"
+ },
+ {
+  "id": "T4-tap-coverage",
+  "themeId": 4,
+  "en": "Households with a functional tap connection",
+  "official": false,
+  "sourceId": "jjm",
+  "module": "/environment",
+  "raw": "pct",
+  "unit": "of households"
+ },
+ {
+  "id": "T5-odf-plus",
+  "themeId": 5,
+  "en": "Whether the GP has been declared ODF Plus",
+  "official": true,
+  "sourceId": "sbmg",
+  "module": "/environment",
+  "raw": "yesno"
+ },
+ {
+  "id": "T5-waste-collection",
+  "themeId": 5,
+  "en": "Households covered by door-to-door waste collection",
+  "official": false,
+  "sourceId": "sbmg",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of households"
+ },
+ {
+  "id": "T5-plantation",
+  "themeId": 5,
+  "en": "Saplings planted and surviving against target",
+  "official": false,
+  "sourceId": "gp_records",
+  "module": "/environment",
+  "raw": "pct",
+  "unit": "of target"
+ },
+ {
+  "id": "T5-greywater",
+  "themeId": 5,
+  "en": "Households with greywater management",
+  "official": false,
+  "sourceId": "sbmg",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of households"
+ },
+ {
+  "id": "T5-pbr",
+  "themeId": 5,
+  "en": "People's Biodiversity Register prepared and current",
+  "official": false,
+  "sourceId": "field_baseline",
+  "module": "/environment",
+  "raw": "yesno"
+ },
+ {
+  "id": "T6-public-buildings",
+  "themeId": 6,
+  "en": "Public buildings (schools, anganwadis, GP office) with required facilities",
+  "official": true,
+  "sourceId": "antyodaya",
+  "module": "/assets",
+  "raw": "pct",
+  "unit": "of public buildings"
+ },
+ {
+  "id": "T6-road-connectivity",
+  "themeId": 6,
+  "en": "All-weather road connectivity to all habitations",
+  "official": false,
+  "sourceId": "pmgsy",
+  "module": "/assets",
+  "raw": "pct",
+  "unit": "of habitations"
+ },
+ {
+  "id": "T6-streetlights",
+  "themeId": 6,
+  "en": "Working streetlights against installed",
+  "official": false,
+  "sourceId": "gp_records",
+  "module": "/assets",
+  "raw": "pct",
+  "unit": "working"
+ },
+ {
+  "id": "T6-gp-office-internet",
+  "themeId": 6,
+  "en": "GP office with working internet",
+  "official": false,
+  "sourceId": "antyodaya",
+  "module": "/centre",
+  "raw": "yesno"
+ },
+ {
+  "id": "T6-community-assets",
+  "themeId": 6,
+  "en": "Community assets with a maintenance plan",
+  "official": false,
+  "sourceId": "gp_records",
+  "module": "/assets",
+  "raw": "pct",
+  "unit": "of assets"
+ },
+ {
+  "id": "T7-state-pensions",
+  "themeId": 7,
+  "en": "Pensions under any state-specific scheme in the GP",
+  "official": true,
+  "sourceId": "nsap",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of eligible people"
+ },
+ {
+  "id": "T7-disability-benefits",
+  "themeId": 7,
+  "en": "Persons with disability receiving benefits",
+  "official": false,
+  "sourceId": "nsap",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of eligible people"
+ },
+ {
+  "id": "T7-ration-coverage",
+  "themeId": 7,
+  "en": "Eligible households with a ration card",
+  "official": false,
+  "sourceId": "nfsa",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of eligible households"
+ },
+ {
+  "id": "T7-scheme-coverage",
+  "themeId": 7,
+  "en": "SC and ST households covered by entitled schemes",
+  "official": false,
+  "sourceId": "antyodaya",
+  "module": "/plan",
+  "raw": "pct",
+  "unit": "of households"
+ },
+ {
+  "id": "T7-social-audit",
+  "themeId": 7,
+  "en": "Social audit of works held this year",
+  "official": false,
+  "sourceId": "nrega_history",
+  "module": "/sabha",
+  "raw": "yesno"
+ },
+ {
+  "id": "T8-sabha-quorum",
+  "themeId": 8,
+  "en": "Gaon Sabhas held with quorum in the year",
+  "official": false,
+  "sourceId": "nirnay",
+  "module": "/sabha",
+  "raw": "sabha",
+  "total": 4,
+  "unit": "Gaon Sabhas with quorum"
+ },
+ {
+  "id": "T8-osr-per-household",
+  "themeId": 8,
+  "en": "Own-source revenue per household",
+  "official": false,
+  "sourceId": "egramswaraj",
+  "module": "/revenue",
+  "raw": "inr",
+  "unit": "per household"
+ },
+ {
+  "id": "T8-accounts-published",
+  "themeId": 8,
+  "en": "Provisional and audited accounts published",
+  "official": false,
+  "sourceId": "egramswaraj",
+  "module": "/books",
+  "raw": "pct",
+  "unit": "of required statements"
+ },
+ {
+  "id": "T8-pai-validated",
+  "themeId": 8,
+  "en": "PAI data validated by the Gaon Sabha",
+  "official": false,
+  "sourceId": "pai",
+  "module": "/sabha",
+  "raw": "yesno"
+ },
+ {
+  "id": "T8-plan-uploaded",
+  "themeId": 8,
+  "en": "Development plan (GPDP) uploaded on time",
+  "official": false,
+  "sourceId": "egramswaraj",
+  "module": "/plan",
+  "raw": "yesno"
+ },
+ {
+  "id": "T9-women-attendance",
+  "themeId": 9,
+  "en": "Women's attendance share at Gaon Sabhas",
+  "official": false,
+  "sourceId": "nirnay",
+  "module": "/sabha",
+  "raw": "pct",
+  "unit": "of attendees"
+ },
+ {
+  "id": "T9-women-shg-enterprises",
+  "themeId": 9,
+  "en": "Women-led SHG enterprises supported",
+  "official": false,
+  "sourceId": "nrlm",
+  "module": "/plan",
+  "raw": "count",
+  "total": 6,
+  "unit": "enterprises"
+ },
+ {
+  "id": "T9-mahila-sabha",
+  "themeId": 9,
+  "en": "Mahila Sabha held before each Gaon Sabha",
+  "official": false,
+  "sourceId": "gp_records",
+  "module": "/sabha",
+  "raw": "yesno"
+ },
+ {
+  "id": "T9-women-safety",
+  "themeId": 9,
+  "en": "Women's safety committee formed and meeting",
+  "official": false,
+  "sourceId": "gp_records",
+  "module": "/sabha",
+  "raw": "yesno"
+ }
+]

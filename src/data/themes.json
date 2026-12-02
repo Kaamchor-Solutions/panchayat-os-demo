@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "key": "poverty_livelihoods",
+  "en": "Poverty Free and Enhanced Livelihoods",
+  "as": "দৰিদ্ৰতামুক্ত আৰু উন্নত জীৱিকাৰ পঞ্চায়ত",
+  "short": "Livelihoods"
+ },
+ {
+  "id": 2,
+  "key": "healthy",
+  "en": "Healthy Panchayat",
+  "as": "স্বাস্থ্যকৰ পঞ্চায়ত",
+  "short": "Health"
+ },
+ {
+  "id": 3,
+  "key": "child_friendly",
+  "en": "Child Friendly Panchayat",
+  "as": "শিশু-বান্ধৱ পঞ্চায়ত",
+  "short": "Children"
+ },
+ {
+  "id": 4,
+  "key": "water_sufficient",
+  "en": "Water Sufficient Panchayat",
+  "as": "পানীত স্বয়ংসম্পূৰ্ণ পঞ্চায়ত",
+  "short": "Water"
+ },
+ {
+  "id": 5,
+  "key": "clean_green",
+  "en": "Clean and Green Panchayat",
+  "as": "পৰিষ্কাৰ আৰু সেউজ পঞ্চায়ত",
+  "short": "Clean and Green"
+ },
+ {
+  "id": 6,
+  "key": "infrastructure",
+  "en": "Panchayat with Self-Sufficient Infrastructure",
+  "as": "স্বয়ংসম্পূৰ্ণ আন্তঃগাঁথনিৰ পঞ্চায়ত",
+  "short": "Infrastructure"
+ },
+ {
+  "id": 7,
+  "key": "socially_just",
+  "en": "Socially Just and Socially Secured Panchayat",
+  "as": "সামাজিকভাৱে ন্যায়পূৰ্ণ আৰু সুৰক্ষিত পঞ্চায়ত",
+  "short": "Social justice"
+ },
+ {
+  "id": 8,
+  "key": "good_governance",
+  "en": "Panchayat with Good Governance",
+  "as": "সুশাসনৰ পঞ্চায়ত",
+  "short": "Governance"
+ },
+ {
+  "id": 9,
+  "key": "women_friendly",
+  "en": "Women Friendly Panchayat",
+  "as": "মহিলা-বান্ধৱ পঞ্চায়ত",
+  "short": "Women"
+ }
+]

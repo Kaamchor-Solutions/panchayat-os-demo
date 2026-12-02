@@ -1,0 +1,444 @@
+[
+ {
+  "roles": [
+   "president",
+   "secretary"
+  ],
+  "q_en": "Why is our Water Sufficient score low?",
+  "a_en": "Two indicators pull it down: no water budget on record, and only 3 of 11 drinking water sources tested this year (Jal Jeevan Mission data, updated 64 days ago). Doing the water budget and testing all sources would add about 35 points to this theme.",
+  "route": "/planner?theme=4",
+  "sources": [
+   "jjm",
+   "field_baseline"
+  ],
+  "id": "Q01",
+  "screen": "PAI Planner"
+ },
+ {
+  "roles": [
+   "president"
+  ],
+  "q_en": "What is the fastest way to grade B?",
+  "a_en": "5 actions, about 13 working days: hold a Gaon Sabha with quorum and record resolutions; validate PAI data at the Gaon Sabha; prepare the village water budget; test all drinking water sources with field test kits; publish provisional accounts on eGramSwaraj. Projected score 60.8, grade B.",
+  "route": "/planner?path=next-grade",
+  "sources": [
+   "pai",
+   "egramswaraj"
+  ],
+  "id": "Q02",
+  "screen": "PAI Planner"
+ },
+ {
+  "roles": [
+   "president",
+   "secretary"
+  ],
+  "q_as": "আমাৰ PAI নম্বৰ কিমান?",
+  "a_as": "আপোনাৰ পঞ্চায়তৰ বৰ্তমান নম্বৰ ৫২ (গ্ৰেড C)। এই মাহৰ কামবোৰ সম্পূৰ্ণ কৰিলে ৯ নম্বৰ বাঢ়িব পাৰে।",
+  "route": "/home",
+  "sources": [
+   "pai"
+  ],
+  "id": "Q03",
+  "screen": "GP Home"
+ },
+ {
+  "roles": [
+   "ceo_zp",
+   "bdo"
+  ],
+  "q_en": "Which GPs in my block missed the plan deadline?",
+  "a_en": "4 of 12 GPs in Pilot Block 1 have not uploaded their development plan on eGramSwaraj. Two of them also have no Gaon Sabha with quorum this year.",
+  "route": "/district?filter=missed-plan",
+  "sources": [
+   "egramswaraj",
+   "nirnay"
+  ],
+  "id": "Q04",
+  "screen": "District view"
+ },
+ {
+  "roles": [
+   "ceo_zp"
+  ],
+  "q_en": "Which 20 GPs in Nagaon can reach grade B fastest?",
+  "a_en": "Here are the 20 with the shortest path. On average they need 3 actions and 5 working days each. 17 of the 20 are held back mainly by Good Governance indicators.",
+  "route": "/district/nagaon?view=fastest",
+  "sources": [
+   "pai"
+  ],
+  "id": "Q05",
+  "screen": "District view"
+ },
+ {
+  "roles": [
+   "commissioner"
+  ],
+  "q_en": "Where are we blind?",
+  "a_en": "For pilot GPs, water testing data is older than 90 days in 58% of cases and audit data is not connected at all. Connecting AuditOnline and refreshing Jal Jeevan data would close the two largest gaps.",
+  "route": "/state?panel=freshness",
+  "sources": [
+   "jjm",
+   "auditonline"
+  ],
+  "id": "Q06",
+  "screen": "State Command Centre"
+ },
+ {
+  "roles": [
+   "secretary"
+  ],
+  "q_en": "Draft the Gaon Sabha notice in Assamese",
+  "a_en": "Draft ready in the Gaon Sabha Kit. Check names and the venue before sending.",
+  "route": "/sabha?step=notice",
+  "sources": [],
+  "id": "Q07",
+  "screen": "Gaon Sabha Kit"
+ },
+ {
+  "roles": [
+   "vcdc_chair",
+   "btc_em"
+  ],
+  "q_en": "What do we need before the water project starts?",
+  "a_en": "A recorded community consent at a Village Council meeting. KJR-VC-03 has none on file. Schedule the meeting from the Sabha Kit; the consent panel will record it.",
+  "route": "/sabha?consent=1",
+  "sources": [
+   "field_baseline"
+  ],
+  "id": "Q08",
+  "screen": "Gaon Sabha Kit"
+ },
+ {
+  "roles": [
+   "president",
+   "secretary",
+   "vcdc_chair"
+  ],
+  "q_en": "What should we do this week?",
+  "q_as": "এই সপ্তাহত আমি কি কৰিব লাগে?",
+  "a_en": "Start with hold a Gaon Sabha with quorum and record resolutions, then validate PAI data at the Gaon Sabha, then prepare the village water budget. These give the most points per day of work. The full list is on your home screen.",
+  "a_as": "আপোনাৰ মূল পৃষ্ঠাত এই সপ্তাহৰ কামৰ তালিকা আছে। প্ৰথমে কোৰামসহ গাঁও সভা, তাৰ পিছত PAI তথ্য প্ৰমাণীকৰণ আৰু পানীৰ বাজেট।",
+  "route": "/home",
+  "sources": [
+   "pai"
+  ],
+  "id": "Q09",
+  "screen": "GP Home"
+ },
+ {
+  "roles": [
+   "secretary"
+  ],
+  "q_en": "What do I have to file, and by when?",
+  "a_en": "Next Gaon Sabha by 2026-10-29; Provisional accounts publication by 2026-11-10; Development plan upload on eGramSwaraj by 2026-11-19; PAI data entry window closes by 2026-12-04. Provisional accounts are not yet published, which blocks the basic grant.",
+  "route": "/home?focus=deadlines",
+  "sources": [
+   "egramswaraj",
+   "pai"
+  ],
+  "id": "Q10",
+  "screen": "GP Home"
+ },
+ {
+  "roles": [
+   "president",
+   "secretary"
+  ],
+  "q_en": "Do we qualify for the performance grant?",
+  "a_en": "Not yet. Own revenue is ₹640 per household; the 16th Finance Commission line is ₹1,200. Growth this year is 6%, below the 10% the prototype assumes for the growth route. A property tax drive and on-time lease renewals are the two biggest levers.",
+  "route": "/revenue",
+  "sources": [
+   "egramswaraj"
+  ],
+  "id": "Q11",
+  "screen": "Revenue Register"
+ },
+ {
+  "roles": [
+   "secretary",
+   "president"
+  ],
+  "q_en": "Are we meeting the basic grant conditions?",
+  "a_en": "Partly. Provisional and audited accounts are not published on eGramSwaraj, and both are conditions for the basic grant. Elections are held and the State Finance Commission is constituted. The Books Desk lists what to close.",
+  "route": "/books",
+  "sources": [
+   "egramswaraj",
+   "auditonline"
+  ],
+  "id": "Q12",
+  "screen": "Books Desk"
+ },
+ {
+  "roles": [
+   "president",
+   "secretary",
+   "vcdc_chair"
+  ],
+  "q_en": "How many people need to attend for quorum?",
+  "a_en": "Quorum is one-tenth of members or 100, whichever is less. With 4,128 voters, you need 100 people present. The last meeting had 88.",
+  "route": "/sabha?step=attendance",
+  "sources": [
+   "nirnay"
+  ],
+  "id": "Q13",
+  "screen": "Gaon Sabha Kit"
+ },
+ {
+  "roles": [
+   "president",
+   "secretary",
+   "vcdc_chair",
+   "commissioner",
+   "btc_em"
+  ],
+  "q_en": "Is the vote on this screen legally binding?",
+  "a_en": "No. The screen records the result of a show of hands at an in-person meeting. The decision is the meeting's, under the Assam Panchayat Act. There is no phone or remote voting.",
+  "route": "/sabha?step=resolutions",
+  "sources": [],
+  "id": "Q14",
+  "screen": "Gaon Sabha Kit"
+ },
+ {
+  "roles": [
+   "president",
+   "secretary",
+   "facilitator"
+  ],
+  "q_en": "Which data sources are out of date for us?",
+  "a_en": "Mission Antyodaya survey, Swachh Bharat Mission (Gramin) are older than 90 days for this GP. Audit data and meeting records are not connected yet. The facilitator can refresh field data on the next visit.",
+  "route": "/home?focus=data",
+  "sources": [
+   "sbmg",
+   "antyodaya"
+  ],
+  "id": "Q15",
+  "screen": "GP Home"
+ },
+ {
+  "roles": [
+   "commissioner"
+  ],
+  "q_en": "Which districts are moving fastest?",
+  "a_en": "In the illustrative 12-month projection, the largest shares of GPs moving up a grade are in Dhubri (38% of GPs), Barpeta (35% of GPs), Kamrup (32% of GPs).",
+  "route": "/state?panel=projection",
+  "sources": [
+   "pai"
+  ],
+  "id": "Q16",
+  "screen": "State Command Centre"
+ },
+ {
+  "roles": [
+   "commissioner",
+   "ceo_zp"
+  ],
+  "q_en": "How many GPs could move from C to B in 12 months?",
+  "a_en": "With one facilitator per block (182) and 60% of planned actions completed, the illustrative projection moves 395 GPs from C to B and 44 from D to C. This is a demo target, not a forecast.",
+  "route": "/state?panel=projection",
+  "sources": [
+   "pai"
+  ],
+  "id": "Q17",
+  "screen": "State Command Centre"
+ },
+ {
+  "roles": [
+   "commissioner",
+   "ceo_zp",
+   "btc_em",
+   "bdo"
+  ],
+  "q_en": "Does this replace eGramSwaraj?",
+  "a_en": "No. It reads plans, receipts and payments from eGramSwaraj, scores from the PAI portal, and pushes meetings to Panchayat NIRNAY. Data entry on those systems stays where it is.",
+  "route": "/sources",
+  "sources": [
+   "egramswaraj",
+   "pai",
+   "nirnay"
+  ],
+  "id": "Q18",
+  "screen": "Data Sources hub"
+ },
+ {
+  "roles": [
+   "ceo_zp",
+   "bdo"
+  ],
+  "q_en": "Which GPs have not been visited in 30 days?",
+  "a_en": "8 of the 24 pilot GPs in Nagaon have had no facilitator visit in 30 days. The Service Centre console lists them with open tickets.",
+  "route": "/centre",
+  "sources": [
+   "field_baseline"
+  ],
+  "id": "Q19",
+  "screen": "Service Centre console"
+ },
+ {
+  "roles": [
+   "facilitator"
+  ],
+  "q_en": "Where do I go today?",
+  "a_en": "Today's route has three GPs, ordered by open tickets and deadlines. Pilot GP 07 comes first: help with the water budget and the Gaon Sabha notice.",
+  "route": "/centre",
+  "sources": [
+   "field_baseline"
+  ],
+  "id": "Q20",
+  "screen": "Service Centre console"
+ },
+ {
+  "roles": [
+   "president",
+   "vcdc_chair"
+  ],
+  "q_en": "Explain our score",
+  "a_en": "Your composite is 52 (grade C). The three weakest themes are Clean and Green Panchayat (36), Panchayat with Good Governance (41), Water Sufficient Panchayat (45). Each theme counts equally, so lifting the weakest ones moves the score fastest.",
+  "route": "/planner",
+  "sources": [
+   "pai"
+  ],
+  "id": "Q21",
+  "screen": "PAI Planner"
+ },
+ {
+  "roles": [
+   "president",
+   "secretary"
+  ],
+  "q_en": "Check our data for mismatches",
+  "a_en": "One mismatch found. Jal Jeevan Mission says 64% of households have a working tap; the draft PAI entry says 90%. Use the Jal Jeevan figure unless you have newer survey data, and note it at the Gaon Sabha.",
+  "route": "/environment",
+  "sources": [
+   "jjm",
+   "pai"
+  ],
+  "id": "Q22",
+  "screen": "Village Environment Record"
+ },
+ {
+  "roles": [
+   "secretary"
+  ],
+  "q_en": "Draft the plan summary in Assamese",
+  "a_en": "Draft ready in the Plan Builder, in English and Assamese. A native speaker should check it before it goes to the Gaon Sabha.",
+  "route": "/plan?lang=as",
+  "sources": [],
+  "id": "Q23",
+  "screen": "Plan Builder"
+ },
+ {
+  "roles": [
+   "president"
+  ],
+  "q_en": "Are we near any National Panchayat Award?",
+  "a_en": "Not yet. Awards look at the top band in each theme. Your best themes are still below that band. The Award readiness panel in the PAI Planner shows the gap for each theme.",
+  "route": "/planner?panel=awards",
+  "sources": [
+   "pai"
+  ],
+  "id": "Q24",
+  "screen": "PAI Planner"
+ },
+ {
+  "roles": [
+   "commissioner",
+   "ceo_zp",
+   "btc_em",
+   "bdo"
+  ],
+  "q_en": "Who enters data in villages with no internet?",
+  "a_en": "The block facilitator. Each district's Service Centre runs visits, collects evidence with photo, GPS and time, and helps the secretary enter data when there is signal.",
+  "route": "/centre",
+  "sources": [
+   "evidence_capture"
+  ],
+  "id": "Q25",
+  "screen": "Service Centre console"
+ },
+ {
+  "roles": [
+   "president",
+   "secretary",
+   "vcdc_chair"
+  ],
+  "q_en": "What will the Gaon Sabha validate?",
+  "a_en": "The PAI data the GP plans to submit for FY 2025-26. The meeting reviews the values, records a show of hands, and the kit marks PAI data as validated.",
+  "route": "/sabha?step=validate",
+  "sources": [
+   "pai"
+  ],
+  "id": "Q26",
+  "screen": "Gaon Sabha Kit"
+ },
+ {
+  "roles": [
+   "btc_em"
+  ],
+  "q_en": "How many VCDCs have a consent record?",
+  "a_en": "18 of 20 pilot VCDCs in Kokrajhar have a community consent recorded at a Village Council meeting. 2 have none, including Pilot VCDC 03, which has a water project waiting.",
+  "route": "/district/kokrajhar",
+  "sources": [
+   "field_baseline"
+  ],
+  "id": "Q27",
+  "screen": "District view"
+ },
+ {
+  "roles": [
+   "ceo_zp",
+   "bdo"
+  ],
+  "q_en": "Which GPs are at risk of dropping a grade?",
+  "a_en": "13 GPs in Nagaon sit within one point of their grade floor. The district view lists them; most of them have data older than 90 days.",
+  "route": "/district/nagaon?view=risk",
+  "sources": [
+   "pai"
+  ],
+  "id": "Q28",
+  "screen": "District view"
+ },
+ {
+  "roles": [
+   "commissioner",
+   "ceo_zp",
+   "bdo",
+   "president",
+   "secretary",
+   "facilitator",
+   "btc_em",
+   "vcdc_chair"
+  ],
+  "q_en": "Where does this data come from?",
+  "a_en": "Every figure carries a source chip with its date. In this prototype all data below the state totals is synthetic. In production, it would come from the systems listed in the Data Sources hub.",
+  "route": "/sources",
+  "sources": [],
+  "id": "Q29",
+  "screen": "Data Sources hub"
+ },
+ {
+  "roles": [
+   "secretary"
+  ],
+  "q_en": "Can untied funds pay salaries?",
+  "a_en": "No. Under the 16th Finance Commission rules, untied grants cannot pay salaries. Half of the basic grant is tied to sanitation, solid waste and water.",
+  "route": "/books",
+  "sources": [],
+  "id": "Q30",
+  "screen": "Books Desk"
+ },
+ {
+  "roles": [
+   "btc_em",
+   "vcdc_chair"
+  ],
+  "q_en": "Which VCDCs can improve fastest?",
+  "a_en": "In Kokrajhar, the VCDCs closest to the next band need a Village Council meeting with quorum, a consent record and a water budget. The district view ranks them with the Fastest to move button.",
+  "route": "/district/kokrajhar?view=fastest",
+  "sources": [
+   "field_baseline"
+  ],
+  "id": "Q31",
+  "screen": "District view"
+ }
+]

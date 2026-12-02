@@ -1,0 +1,254 @@
+{
+ "sources": [
+  {
+   "id": "egramswaraj",
+   "name": "eGramSwaraj",
+   "owner": "Ministry of Panchayati Raj",
+   "access": "public_report",
+   "granularity": "GP",
+   "licence": "Government public report",
+   "feeds": [
+    "plan",
+    "books",
+    "osr"
+   ],
+   "url": "https://egramswaraj.gov.in",
+   "reference": false
+  },
+  {
+   "id": "pfms",
+   "name": "PFMS (via eGramSwaraj)",
+   "owner": "Ministry of Finance",
+   "access": "public_report",
+   "granularity": "GP",
+   "licence": "Government public report",
+   "feeds": [
+    "books"
+   ],
+   "url": "https://pfms.nic.in",
+   "reference": false
+  },
+  {
+   "id": "auditonline",
+   "name": "AuditOnline",
+   "owner": "Ministry of Panchayati Raj",
+   "access": "planned",
+   "granularity": "GP",
+   "licence": "Needs department access",
+   "feeds": [
+    "books"
+   ],
+   "url": "https://auditonline.gov.in",
+   "reference": false
+  },
+  {
+   "id": "pai",
+   "name": "PAI portal",
+   "owner": "Ministry of Panchayati Raj",
+   "access": "public_report",
+   "granularity": "GP",
+   "licence": "Government public report",
+   "feeds": [
+    "pai"
+   ],
+   "url": "https://pai.gov.in",
+   "reference": false
+  },
+  {
+   "id": "nirnay",
+   "name": "Panchayat NIRNAY",
+   "owner": "Ministry of Panchayati Raj",
+   "access": "planned",
+   "granularity": "GP",
+   "licence": "Needs department access",
+   "feeds": [
+    "sabha"
+   ],
+   "url": "",
+   "reference": false
+  },
+  {
+   "id": "sabhasaar",
+   "name": "SabhaSaar",
+   "owner": "Ministry of Panchayati Raj",
+   "access": "planned",
+   "granularity": "Meeting",
+   "licence": "Needs department access",
+   "feeds": [
+    "sabha"
+   ],
+   "url": "",
+   "reference": false
+  },
+  {
+   "id": "meripanchayat",
+   "name": "Meri Panchayat",
+   "owner": "Ministry of Panchayati Raj",
+   "access": "manual",
+   "granularity": "GP",
+   "licence": "App only",
+   "feeds": [
+    "citizen"
+   ],
+   "url": "",
+   "reference": false
+  },
+  {
+   "id": "lgd",
+   "name": "Local Government Directory (LGD)",
+   "owner": "Ministry of Panchayati Raj",
+   "access": "api",
+   "granularity": "Village and GP codes",
+   "licence": "Government Open Data License India",
+   "feeds": [
+    "spine"
+   ],
+   "url": "https://lgdirectory.gov.in",
+   "reference": true
+  },
+  {
+   "id": "census2011",
+   "name": "Census 2011 village data",
+   "owner": "Office of the Registrar General",
+   "access": "public_report",
+   "granularity": "Village",
+   "licence": "Government Open Data License India",
+   "feeds": [
+    "profile"
+   ],
+   "url": "https://censusindia.gov.in",
+   "reference": true
+  },
+  {
+   "id": "antyodaya",
+   "name": "Mission Antyodaya survey",
+   "owner": "Ministry of Rural Development",
+   "access": "public_report",
+   "granularity": "GP and village",
+   "licence": "Government open data",
+   "feeds": [
+    "profile",
+    "assets"
+   ],
+   "url": "https://missionantyodaya.nic.in",
+   "reference": false
+  },
+  {
+   "id": "jjm",
+   "name": "Jal Jeevan Mission WQMIS",
+   "owner": "Ministry of Jal Shakti",
+   "access": "public_report",
+   "granularity": "Village and source",
+   "licence": "Government public dashboard",
+   "feeds": [
+    "env"
+   ],
+   "url": "https://ejalshakti.gov.in/jjmreport/Quality/WQMIS_Dashboard.aspx",
+   "reference": false
+  },
+  {
+   "id": "sbmg",
+   "name": "Swachh Bharat Mission (Gramin)",
+   "owner": "Ministry of Jal Shakti",
+   "access": "public_report",
+   "granularity": "Village",
+   "licence": "Government public dashboard",
+   "feeds": [
+    "env"
+   ],
+   "url": "https://sbm.gov.in",
+   "reference": false
+  },
+  {
+   "id": "asdma",
+   "name": "ASDMA flood reports",
+   "owner": "Assam State Disaster Management Authority",
+   "access": "public_report",
+   "granularity": "Village by revenue circle",
+   "licence": "Public PDF reports",
+   "feeds": [
+    "env"
+   ],
+   "url": "https://www.asdma.gov.in",
+   "reference": false
+  },
+  {
+   "id": "nrega_history",
+   "name": "MGNREGA history (pre July 2026)",
+   "owner": "Ministry of Rural Development",
+   "access": "public_report",
+   "granularity": "GP",
+   "licence": "Government public report",
+   "feeds": [
+    "profile"
+   ],
+   "url": "https://nrega.nic.in",
+   "reference": true
+  },
+  {
+   "id": "bhuvan",
+   "name": "Bhuvan Panchayat",
+   "owner": "ISRO NRSC",
+   "access": "planned",
+   "granularity": "GP map layers",
+   "licence": "View only; reuse terms unclear",
+   "feeds": [
+    "map"
+   ],
+   "url": "",
+   "reference": false
+  },
+  {
+   "id": "sentinel",
+   "name": "Sentinel-1 and 2 satellite",
+   "owner": "European Space Agency (Copernicus)",
+   "access": "planned",
+   "granularity": "10 m pixels",
+   "licence": "Free and open",
+   "feeds": [
+    "env"
+   ],
+   "url": "https://dataspace.copernicus.eu",
+   "reference": false
+  },
+  {
+   "id": "field_baseline",
+   "name": "Field baselines (simulated)",
+   "owner": "Kaamchor",
+   "access": "manual",
+   "granularity": "Village and household sample",
+   "licence": "Proprietary",
+   "feeds": [
+    "env",
+    "profile",
+    "sabha"
+   ],
+   "url": "",
+   "reference": false
+  },
+  {
+   "id": "evidence_capture",
+   "name": "Geo-tagged evidence capture",
+   "owner": "Kaamchor",
+   "access": "api",
+   "granularity": "Photo, GPS, time",
+   "licence": "Proprietary",
+   "feeds": [
+    "evidence"
+   ],
+   "url": "",
+   "reference": false
+  }
+ ],
+ "extraNames": {
+  "nrlm": "DAY-NRLM",
+  "pmayg": "PMAY-G",
+  "hmis": "Health MIS",
+  "crs": "Civil Registration System",
+  "icds": "Poshan Tracker (ICDS)",
+  "pmgsy": "PMGSY",
+  "nsap": "NSAP and state pensions",
+  "nfsa": "NFSA ration data",
+  "gp_records": "GP records"
+ }
+}

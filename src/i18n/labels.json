@@ -1,0 +1,59 @@
+{
+  "_note": "Regime-dependent labels. {gp}, {gpShort}, {gps}, {sabha}, {zp}, {block}, {state}, {headOf} in any string are replaced from here.",
+  "PRD": {
+    "en": {
+      "gp": "Gaon Panchayat",
+      "gpShort": "GP",
+      "gps": "GPs",
+      "sabha": "Gaon Sabha",
+      "zp": "Zilla Parishad",
+      "block": "Block",
+      "state": "Assam (P&RD)",
+      "headOf": "President",
+      "gpPlural": "Gaon Panchayats",
+      "ceoTitle": "CEO, Zilla Parishad",
+      "planName": "GPDP"
+    },
+    "as": {
+      "gp": "গাঁও পঞ্চায়ত",
+      "gpShort": "পঞ্চায়ত",
+      "gps": "পঞ্চায়ত",
+      "sabha": "গাঁও সভা",
+      "zp": "জিলা পৰিষদ",
+      "block": "উন্নয়ন খণ্ড",
+      "state": "অসম (পঞ্চায়ত আৰু গ্ৰাম্য উন্নয়ন)",
+      "headOf": "সভাপতি",
+      "gpPlural": "গাঁও পঞ্চায়তসমূহ",
+      "ceoTitle": "মুখ্য কাৰ্যবাহী বিষয়া, জিলা পৰিষদ",
+      "planName": "GPDP"
+    }
+  },
+  "BTR": {
+    "en": {
+      "gp": "VCDC",
+      "gpShort": "VCDC",
+      "gps": "VCDCs",
+      "sabha": "Village Council meeting",
+      "zp": "BTC",
+      "block": "Development Block",
+      "state": "Bodoland Territorial Region",
+      "headOf": "Chair",
+      "gpPlural": "VCDCs",
+      "ceoTitle": "District officer, BTC",
+      "planName": "village plan"
+    },
+    "as": {
+      "gp": "ভিচিডিচি",
+      "gpShort": "ভিচিডিচি",
+      "gps": "ভিচিডিচি",
+      "sabha": "গাঁও পৰিষদৰ সভা",
+      "zp": "বিটিচি",
+      "block": "উন্নয়ন খণ্ড",
+      "state": "বড়োলেণ্ড আঞ্চলিক অঞ্চল",
+      "headOf": "অধ্যক্ষ",
+      "gpPlural": "ভিচিডিচিসমূহ",
+      "ceoTitle": "জিলা বিষয়া, বিটিচি",
+      "planName": "গাঁৱৰ পৰিকল্পনা"
+    }
+  }
+}

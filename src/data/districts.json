@@ -1,0 +1,425 @@
+[
+ {
+  "id": "bajali",
+  "name": "Bajali",
+  "code": "BJL",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 1,
+   "col": 2
+  },
+  "gpCount": 45
+ },
+ {
+  "id": "barpeta",
+  "name": "Barpeta",
+  "code": "BPT",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 1,
+   "col": 3
+  },
+  "gpCount": 120
+ },
+ {
+  "id": "biswanath",
+  "name": "Biswanath",
+  "code": "BSN",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 0,
+   "col": 7
+  },
+  "gpCount": 70
+ },
+ {
+  "id": "bongaigaon",
+  "name": "Bongaigaon",
+  "code": "BNG",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 1,
+   "col": 1
+  },
+  "gpCount": 55
+ },
+ {
+  "id": "cachar",
+  "name": "Cachar",
+  "code": "CCR",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 4,
+   "col": 7
+  },
+  "gpCount": 170
+ },
+ {
+  "id": "charaideo",
+  "name": "Charaideo",
+  "code": "CRD",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 2,
+   "col": 10
+  },
+  "gpCount": 45
+ },
+ {
+  "id": "darrang",
+  "name": "Darrang",
+  "code": "DRG",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 1,
+   "col": 5
+  },
+  "gpCount": 90
+ },
+ {
+  "id": "dhemaji",
+  "name": "Dhemaji",
+  "code": "DMJ",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 0,
+   "col": 9
+  },
+  "gpCount": 65
+ },
+ {
+  "id": "dhubri",
+  "name": "Dhubri",
+  "code": "DBR",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 1,
+   "col": 0
+  },
+  "gpCount": 140
+ },
+ {
+  "id": "dibrugarh",
+  "name": "Dibrugarh",
+  "code": "DBG",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 1,
+   "col": 10
+  },
+  "gpCount": 90
+ },
+ {
+  "id": "goalpara",
+  "name": "Goalpara",
+  "code": "GLP",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 2,
+   "col": 1
+  },
+  "gpCount": 87
+ },
+ {
+  "id": "golaghat",
+  "name": "Golaghat",
+  "code": "GLG",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 2,
+   "col": 7
+  },
+  "gpCount": 85
+ },
+ {
+  "id": "hailakandi",
+  "name": "Hailakandi",
+  "code": "HLK",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 4,
+   "col": 6
+  },
+  "gpCount": 60
+ },
+ {
+  "id": "hojai",
+  "name": "Hojai",
+  "code": "HJI",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 3,
+   "col": 6
+  },
+  "gpCount": 55
+ },
+ {
+  "id": "jorhat",
+  "name": "Jorhat",
+  "code": "JRT",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 2,
+   "col": 8
+  },
+  "gpCount": 60
+ },
+ {
+  "id": "kamrup",
+  "name": "Kamrup",
+  "code": "KMR",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 2,
+   "col": 3
+  },
+  "gpCount": 135
+ },
+ {
+  "id": "kamrup-metropolitan",
+  "name": "Kamrup Metropolitan",
+  "code": "KMM",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 2,
+   "col": 4
+  },
+  "gpCount": 20
+ },
+ {
+  "id": "lakhimpur",
+  "name": "Lakhimpur",
+  "code": "LKP",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 0,
+   "col": 8
+  },
+  "gpCount": 90
+ },
+ {
+  "id": "majuli",
+  "name": "Majuli",
+  "code": "MJL",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 1,
+   "col": 8
+  },
+  "gpCount": 20
+ },
+ {
+  "id": "morigaon",
+  "name": "Morigaon",
+  "code": "MRG",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 2,
+   "col": 5
+  },
+  "gpCount": 85
+ },
+ {
+  "id": "nagaon",
+  "name": "Nagaon",
+  "code": "NGN",
+  "regime": "PRD",
+  "isPilot": true,
+  "tile": {
+   "row": 2,
+   "col": 6
+  },
+  "gpCount": 150
+ },
+ {
+  "id": "nalbari",
+  "name": "Nalbari",
+  "code": "NLB",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 1,
+   "col": 4
+  },
+  "gpCount": 70
+ },
+ {
+  "id": "sivasagar",
+  "name": "Sivasagar",
+  "code": "SVS",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 2,
+   "col": 9
+  },
+  "gpCount": 70
+ },
+ {
+  "id": "sonitpur",
+  "name": "Sonitpur",
+  "code": "STP",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 1,
+   "col": 6
+  },
+  "gpCount": 95
+ },
+ {
+  "id": "south-salmara-mankachar",
+  "name": "South Salmara-Mankachar",
+  "code": "SSM",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 2,
+   "col": 0
+  },
+  "gpCount": 30
+ },
+ {
+  "id": "sribhumi",
+  "name": "Sribhumi",
+  "code": "SBM",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 4,
+   "col": 5
+  },
+  "gpCount": 105
+ },
+ {
+  "id": "tinsukia",
+  "name": "Tinsukia",
+  "code": "TSK",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 1,
+   "col": 11
+  },
+  "gpCount": 85
+ },
+ {
+  "id": "kokrajhar",
+  "name": "Kokrajhar",
+  "code": "KJR",
+  "regime": "BTR",
+  "isPilot": true,
+  "tile": {
+   "row": 0,
+   "col": 1
+  },
+  "gpCount": 110
+ },
+ {
+  "id": "chirang",
+  "name": "Chirang",
+  "code": "CRG",
+  "regime": "BTR",
+  "isPilot": false,
+  "tile": {
+   "row": 0,
+   "col": 2
+  },
+  "gpCount": 70
+ },
+ {
+  "id": "baksa",
+  "name": "Baksa",
+  "code": "BKS",
+  "regime": "BTR",
+  "isPilot": false,
+  "tile": {
+   "row": 0,
+   "col": 3
+  },
+  "gpCount": 95
+ },
+ {
+  "id": "tamulpur",
+  "name": "Tamulpur",
+  "code": "TML",
+  "regime": "BTR",
+  "isPilot": false,
+  "tile": {
+   "row": 0,
+   "col": 4
+  },
+  "gpCount": 60
+ },
+ {
+  "id": "udalguri",
+  "name": "Udalguri",
+  "code": "UDL",
+  "regime": "BTR",
+  "isPilot": false,
+  "tile": {
+   "row": 0,
+   "col": 5
+  },
+  "gpCount": 85
+ },
+ {
+  "id": "west-karbi-anglong",
+  "name": "West Karbi Anglong",
+  "code": "WKA",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 3,
+   "col": 5
+  },
+  "gpCount": 0,
+  "outOfScope": true
+ },
+ {
+  "id": "karbi-anglong",
+  "name": "Karbi Anglong",
+  "code": "KAN",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 3,
+   "col": 7
+  },
+  "gpCount": 0,
+  "outOfScope": true
+ },
+ {
+  "id": "dima-hasao",
+  "name": "Dima Hasao",
+  "code": "DHS",
+  "regime": "PRD",
+  "isPilot": false,
+  "tile": {
+   "row": 3,
+   "col": 8
+  },
+  "gpCount": 0,
+  "outOfScope": true
+ }
+]

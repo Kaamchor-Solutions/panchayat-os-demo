@@ -1,0 +1,819 @@
+[
+ {
+  "id": "A-W01",
+  "title_en": "Prepare the village water budget",
+  "title_as": "গাঁৱৰ পানীৰ বাজেট প্ৰস্তুত কৰক",
+  "theme_id": 4,
+  "indicator_ids": [
+   "T4-water-budgeting"
+  ],
+  "delta_indicator": 80,
+  "effort_days": 3,
+  "cost_inr": 0,
+  "owner_role": "facilitator",
+  "evidence": "document",
+  "prerequisites": [],
+  "grant_link": "basic_tied"
+ },
+ {
+  "id": "A-W02",
+  "title_en": "Test all drinking water sources with field test kits",
+  "title_as": "ফিল্ড টেষ্ট কিটেৰে সকলো খোৱা পানীৰ উৎস পৰীক্ষা কৰক",
+  "theme_id": 4,
+  "indicator_ids": [
+   "T4-ftk-testing"
+  ],
+  "delta_indicator": 60,
+  "effort_days": 4,
+  "cost_inr": 2000,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "basic_tied"
+ },
+ {
+  "id": "A-W03",
+  "title_en": "Assign a caretaker for drinking water assets",
+  "title_as": "খোৱা পানীৰ সম্পদৰ বাবে তত্বাৱধায়ক নিযুক্ত কৰক",
+  "theme_id": 4,
+  "indicator_ids": [
+   "T4-water-maintenance"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 1,
+  "cost_inr": 0,
+  "owner_role": "president",
+  "evidence": "resolution",
+  "prerequisites": [],
+  "grant_link": "basic_tied"
+ },
+ {
+  "id": "A-C01",
+  "title_en": "Start door-to-door waste collection in two villages",
+  "title_as": "দুখন গাঁৱত ঘৰে ঘৰে আৱৰ্জনা সংগ্ৰহ আৰম্ভ কৰক",
+  "theme_id": 5,
+  "indicator_ids": [
+   "T5-waste-collection"
+  ],
+  "delta_indicator": 35,
+  "effort_days": 10,
+  "cost_inr": 40000,
+  "owner_role": "secretary",
+  "evidence": "photo",
+  "prerequisites": [
+   "A-G01"
+  ],
+  "grant_link": "basic_tied"
+ },
+ {
+  "id": "A-C02",
+  "title_en": "Submit ODF Plus verification request",
+  "title_as": "ODF Plus পৰীক্ষণৰ আবেদন দাখিল কৰক",
+  "theme_id": 5,
+  "indicator_ids": [
+   "T5-odf-plus"
+  ],
+  "delta_indicator": 50,
+  "effort_days": 2,
+  "cost_inr": 0,
+  "owner_role": "secretary",
+  "evidence": "document",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-G01",
+  "title_en": "Hold a Gaon Sabha with quorum and record resolutions",
+  "title_as": "কোৰামসহ গাঁও সভা আয়োজন কৰি প্ৰস্তাৱ লিপিবদ্ধ কৰক",
+  "theme_id": 8,
+  "indicator_ids": [
+   "T8-sabha-quorum",
+   "T9-women-attendance"
+  ],
+  "delta_indicator": 45,
+  "effort_days": 2,
+  "cost_inr": 3000,
+  "owner_role": "president",
+  "evidence": "resolution",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-G02",
+  "title_en": "Publish provisional accounts on eGramSwaraj",
+  "title_as": "eGramSwarajত অস্থায়ী হিচাপ প্ৰকাশ কৰক",
+  "theme_id": 8,
+  "indicator_ids": [
+   "T8-accounts-published"
+  ],
+  "delta_indicator": 50,
+  "effort_days": 3,
+  "cost_inr": 0,
+  "owner_role": "secretary",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-G03",
+  "title_en": "Run a property tax collection drive",
+  "title_as": "সম্পত্তি কৰ সংগ্ৰহ অভিযান চলাওক",
+  "theme_id": 8,
+  "indicator_ids": [
+   "T8-osr-per-household"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 12,
+  "cost_inr": 5000,
+  "owner_role": "secretary",
+  "evidence": "data_entry",
+  "prerequisites": [
+   "A-G01"
+  ],
+  "grant_link": "performance"
+ },
+ {
+  "id": "A-G04",
+  "title_en": "Validate PAI data at the Gaon Sabha",
+  "title_as": "গাঁও সভাত PAI তথ্য প্ৰমাণিত কৰক",
+  "theme_id": 8,
+  "indicator_ids": [
+   "T8-pai-validated"
+  ],
+  "delta_indicator": 70,
+  "effort_days": 1,
+  "cost_inr": 0,
+  "owner_role": "president",
+  "evidence": "resolution",
+  "prerequisites": [
+   "A-G01"
+  ],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-K01",
+  "title_en": "Birth registration camp with the anganwadi worker",
+  "title_as": "অংগনবাড়ী কৰ্মীৰ সৈতে জন্ম পঞ্জীয়ন শিবিৰ",
+  "theme_id": 3,
+  "indicator_ids": [
+   "T3-birth-registration"
+  ],
+  "delta_indicator": 25,
+  "effort_days": 2,
+  "cost_inr": 1500,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "basic_untied"
+ },
+ {
+  "id": "A-S01",
+  "title_en": "Pension enrolment drive for eligible elders",
+  "title_as": "যোগ্য বয়োজ্যেষ্ঠসকলৰ বাবে পেঞ্চন নামভৰ্তি অভিযান",
+  "theme_id": 7,
+  "indicator_ids": [
+   "T7-state-pensions"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 3,
+  "cost_inr": 1000,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-I01",
+  "title_en": "Geo-tag and rate all public buildings",
+  "title_as": "সকলো ৰাজহুৱা ঘৰ জিঅ'-টেগ কৰি মূল্যায়ন কৰক",
+  "theme_id": 6,
+  "indicator_ids": [
+   "T6-public-buildings"
+  ],
+  "delta_indicator": 15,
+  "effort_days": 3,
+  "cost_inr": 0,
+  "owner_role": "facilitator",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-P01",
+  "title_en": "Link self-help group members to a bank credit camp",
+  "title_as": "স্বসহায়ক গোটৰ সদস্যসকলক বেংক ঋণ শিবিৰৰ সৈতে সংযোগ কৰক",
+  "theme_id": 1,
+  "indicator_ids": [
+   "T1-shg-membership"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 4,
+  "cost_inr": 2000,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-P02",
+  "title_en": "Map irrigation sources and plan minor irrigation works",
+  "title_as": "জলসিঞ্চনৰ উৎস চিহ্নিত কৰি সৰু জলসিঞ্চন কামৰ পৰিকল্পনা কৰক",
+  "theme_id": 1,
+  "indicator_ids": [
+   "T1-irrigated-land"
+  ],
+  "delta_indicator": 15,
+  "effort_days": 6,
+  "cost_inr": 0,
+  "owner_role": "secretary",
+  "evidence": "document",
+  "prerequisites": [],
+  "grant_link": "basic_untied"
+ },
+ {
+  "id": "A-P03",
+  "title_en": "Run a livelihood skills session with NRLM",
+  "title_as": "NRLMৰ সৈতে জীৱিকা দক্ষতা প্ৰশিক্ষণ চলাওক",
+  "theme_id": 1,
+  "indicator_ids": [
+   "T1-livelihood-training"
+  ],
+  "delta_indicator": 25,
+  "effort_days": 3,
+  "cost_inr": 5000,
+  "owner_role": "facilitator",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "basic_untied"
+ },
+ {
+  "id": "A-P04",
+  "title_en": "Verify completed rural houses with geo-tagged photos",
+  "title_as": "জিঅ'-টেগ কৰা ফটোৰে সম্পূৰ্ণ হোৱা গৃহ পৰীক্ষা কৰক",
+  "theme_id": 1,
+  "indicator_ids": [
+   "T1-pmay-houses"
+  ],
+  "delta_indicator": 15,
+  "effort_days": 4,
+  "cost_inr": 0,
+  "owner_role": "facilitator",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-P05",
+  "title_en": "Start farmer field observation (AESA) logs in two villages",
+  "title_as": "দুখন গাঁৱত খেতিয়কৰ পথাৰ পৰ্যবেক্ষণ (AESA) আৰম্ভ কৰক",
+  "theme_id": 1,
+  "indicator_ids": [
+   "T1-farm-advisory"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 5,
+  "cost_inr": 3000,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-H01",
+  "title_en": "Hold a Village Health, Sanitation and Nutrition Committee meeting",
+  "title_as": "গাঁও স্বাস্থ্য, অনাময় আৰু পুষ্টি সমিতিৰ সভা আয়োজন কৰক",
+  "theme_id": 2,
+  "indicator_ids": [
+   "T2-vhsnc-meetings"
+  ],
+  "delta_indicator": 24,
+  "effort_days": 2,
+  "cost_inr": 500,
+  "owner_role": "president",
+  "evidence": "resolution",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-H02",
+  "title_en": "Ayushman Bharat card enrolment camp",
+  "title_as": "আয়ুষ্মান ভাৰত কাৰ্ড নামভৰ্তি শিবিৰ",
+  "theme_id": 2,
+  "indicator_ids": [
+   "T2-ayushman-cards"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 3,
+  "cost_inr": 2000,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-H03",
+  "title_en": "Track pregnancies with ASHA workers for institutional delivery",
+  "title_as": "অনুষ্ঠানিক প্ৰসৱৰ বাবে আশা কৰ্মীৰ সৈতে গৰ্ভৱতীৰ তথ্য ৰাখক",
+  "theme_id": 2,
+  "indicator_ids": [
+   "T2-institutional-deliveries"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 5,
+  "cost_inr": 0,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-H04",
+  "title_en": "Immunisation catch-up day with the ANM",
+  "title_as": "ANMৰ সৈতে টীকাকৰণ পূৰণ দিৱস",
+  "theme_id": 2,
+  "indicator_ids": [
+   "T2-full-immunisation"
+  ],
+  "delta_indicator": 24,
+  "effort_days": 2,
+  "cost_inr": 1000,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-H05",
+  "title_en": "Fix power and water at the health sub-centre",
+  "title_as": "স্বাস্থ্য উপকেন্দ্ৰত বিদ্যুৎ আৰু পানী মেৰামতি কৰক",
+  "theme_id": 2,
+  "indicator_ids": [
+   "T2-hwc-functional"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 8,
+  "cost_inr": 25000,
+  "owner_role": "secretary",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "basic_untied"
+ },
+ {
+  "id": "A-K02",
+  "title_en": "Add drinking water and toilets at anganwadi centres",
+  "title_as": "অংগনবাড়ী কেন্দ্ৰত খোৱা পানী আৰু শৌচালয় যোগ কৰক",
+  "theme_id": 3,
+  "indicator_ids": [
+   "T3-anganwadi-facilities"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 10,
+  "cost_inr": 60000,
+  "owner_role": "secretary",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "basic_tied"
+ },
+ {
+  "id": "A-K03",
+  "title_en": "Hold a Bal Sabha (children's meeting)",
+  "title_as": "বাল সভা (শিশুৰ সভা) আয়োজন কৰক",
+  "theme_id": 3,
+  "indicator_ids": [
+   "T3-child-sabha"
+  ],
+  "delta_indicator": 24,
+  "effort_days": 2,
+  "cost_inr": 1000,
+  "owner_role": "president",
+  "evidence": "resolution",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-K04",
+  "title_en": "Door-to-door school enrolment drive",
+  "title_as": "ঘৰে ঘৰে বিদ্যালয় নামভৰ্তি অভিযান",
+  "theme_id": 3,
+  "indicator_ids": [
+   "T3-school-enrolment"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 4,
+  "cost_inr": 0,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-K05",
+  "title_en": "Monthly growth monitoring at anganwadi centres",
+  "title_as": "অংগনবাড়ীত মাহেকীয়া বৃদ্ধি নিৰীক্ষণ",
+  "theme_id": 3,
+  "indicator_ids": [
+   "T3-malnutrition-tracking"
+  ],
+  "delta_indicator": 24,
+  "effort_days": 3,
+  "cost_inr": 0,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-W04",
+  "title_en": "Repair non-functional tap connections",
+  "title_as": "অকামিলা টেপ সংযোগ মেৰামতি কৰক",
+  "theme_id": 4,
+  "indicator_ids": [
+   "T4-tap-coverage"
+  ],
+  "delta_indicator": 25,
+  "effort_days": 6,
+  "cost_inr": 30000,
+  "owner_role": "secretary",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "basic_tied"
+ },
+ {
+  "id": "A-W05",
+  "title_en": "Train women of the water committee to use field test kits",
+  "title_as": "পানী সমিতিৰ মহিলাসকলক ফিল্ড টেষ্ট কিট ব্যৱহাৰৰ প্ৰশিক্ষণ দিয়ক",
+  "theme_id": 4,
+  "indicator_ids": [
+   "T4-ftk-testing"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 3,
+  "cost_inr": 1000,
+  "owner_role": "facilitator",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "basic_tied"
+ },
+ {
+  "id": "A-W06",
+  "title_en": "Build recharge pits near drinking water sources",
+  "title_as": "খোৱা পানীৰ উৎসৰ ওচৰত ৰিচাৰ্জ গাঁত নিৰ্মাণ কৰক",
+  "theme_id": 4,
+  "indicator_ids": [
+   "T4-water-maintenance"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 8,
+  "cost_inr": 20000,
+  "owner_role": "secretary",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "basic_tied"
+ },
+ {
+  "id": "A-C03",
+  "title_en": "Plantation drive on GP land",
+  "title_as": "পঞ্চায়তৰ মাটিত বৃক্ষৰোপণ অভিযান",
+  "theme_id": 5,
+  "indicator_ids": [
+   "T5-plantation"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 5,
+  "cost_inr": 8000,
+  "owner_role": "president",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "basic_untied"
+ },
+ {
+  "id": "A-C04",
+  "title_en": "Build soak pits for greywater in two villages",
+  "title_as": "দুখন গাঁৱত ব্যৱহৃত পানীৰ বাবে শোষণ গাঁত নিৰ্মাণ কৰক",
+  "theme_id": 5,
+  "indicator_ids": [
+   "T5-greywater"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 8,
+  "cost_inr": 30000,
+  "owner_role": "secretary",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "basic_tied"
+ },
+ {
+  "id": "A-C05",
+  "title_en": "Prepare or update the People's Biodiversity Register",
+  "title_as": "জনসাধাৰণৰ জৈৱবৈচিত্ৰ্য পঞ্জী প্ৰস্তুত বা উন্নীত কৰক",
+  "theme_id": 5,
+  "indicator_ids": [
+   "T5-pbr"
+  ],
+  "delta_indicator": 50,
+  "effort_days": 15,
+  "cost_inr": 10000,
+  "owner_role": "facilitator",
+  "evidence": "document",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-C06",
+  "title_en": "Pass a single-use plastic ban at the Gaon Sabha",
+  "title_as": "গাঁও সভাত একবাৰ ব্যৱহাৰ্য প্লাষ্টিক নিষেধ প্ৰস্তাৱ গ্ৰহণ কৰক",
+  "theme_id": 5,
+  "indicator_ids": [
+   "T5-waste-collection"
+  ],
+  "delta_indicator": 10,
+  "effort_days": 1,
+  "cost_inr": 0,
+  "owner_role": "president",
+  "evidence": "resolution",
+  "prerequisites": [
+   "A-G01"
+  ],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-I02",
+  "title_en": "Survey all-weather road gaps and propose works",
+  "title_as": "সকলো বতৰৰ পথৰ অভাৱ সমীক্ষা কৰি কামৰ প্ৰস্তাৱ দিয়ক",
+  "theme_id": 6,
+  "indicator_ids": [
+   "T6-road-connectivity"
+  ],
+  "delta_indicator": 10,
+  "effort_days": 4,
+  "cost_inr": 0,
+  "owner_role": "secretary",
+  "evidence": "document",
+  "prerequisites": [],
+  "grant_link": "basic_untied"
+ },
+ {
+  "id": "A-I03",
+  "title_en": "Repair streetlights",
+  "title_as": "পথৰ লাইট মেৰামতি কৰক",
+  "theme_id": 6,
+  "indicator_ids": [
+   "T6-streetlights"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 5,
+  "cost_inr": 25000,
+  "owner_role": "secretary",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "basic_untied"
+ },
+ {
+  "id": "A-I04",
+  "title_en": "Set up internet at the GP office",
+  "title_as": "পঞ্চায়ত কাৰ্যালয়ত ইণ্টাৰনেট সংযোগ কৰক",
+  "theme_id": 6,
+  "indicator_ids": [
+   "T6-gp-office-internet"
+  ],
+  "delta_indicator": 40,
+  "effort_days": 5,
+  "cost_inr": 15000,
+  "owner_role": "facilitator",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "basic_untied"
+ },
+ {
+  "id": "A-I05",
+  "title_en": "Maintenance plan for the community hall and market shed",
+  "title_as": "সামূহিক ভৱন আৰু বজাৰ চালিৰ ৰক্ষণাবেক্ষণ পৰিকল্পনা",
+  "theme_id": 6,
+  "indicator_ids": [
+   "T6-community-assets"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 3,
+  "cost_inr": 0,
+  "owner_role": "secretary",
+  "evidence": "document",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-S02",
+  "title_en": "Disability certificate camp with the health department",
+  "title_as": "স্বাস্থ্য বিভাগৰ সৈতে বিকলাংগ প্ৰমাণপত্ৰ শিবিৰ",
+  "theme_id": 7,
+  "indicator_ids": [
+   "T7-disability-benefits"
+  ],
+  "delta_indicator": 25,
+  "effort_days": 3,
+  "cost_inr": 2000,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-S03",
+  "title_en": "Check and correct ration card coverage",
+  "title_as": "ৰেচন কাৰ্ডৰ আওতা পৰীক্ষা আৰু শুদ্ধ কৰক",
+  "theme_id": 7,
+  "indicator_ids": [
+   "T7-ration-coverage"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 4,
+  "cost_inr": 0,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-S04",
+  "title_en": "Scheme saturation drive for SC and ST households",
+  "title_as": "অনুসূচিত জাতি আৰু জনজাতিৰ ঘৰৰ বাবে আঁচনি পূৰ্ণতা অভিযান",
+  "theme_id": 7,
+  "indicator_ids": [
+   "T7-scheme-coverage"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 5,
+  "cost_inr": 1000,
+  "owner_role": "facilitator",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-S05",
+  "title_en": "Hold the social audit of works",
+  "title_as": "কামৰ সামাজিক পৰীক্ষণ আয়োজন কৰক",
+  "theme_id": 7,
+  "indicator_ids": [
+   "T7-social-audit"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 4,
+  "cost_inr": 2000,
+  "owner_role": "president",
+  "evidence": "resolution",
+  "prerequisites": [
+   "A-G01"
+  ],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-G05",
+  "title_en": "Upload the development plan (GPDP) on eGramSwaraj",
+  "title_as": "eGramSwarajত উন্নয়ন পৰিকল্পনা (GPDP) আপলোড কৰক",
+  "theme_id": 8,
+  "indicator_ids": [
+   "T8-plan-uploaded"
+  ],
+  "delta_indicator": 50,
+  "effort_days": 5,
+  "cost_inr": 0,
+  "owner_role": "secretary",
+  "evidence": "data_entry",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-G06",
+  "title_en": "Reply to open audit objections from AuditOnline",
+  "title_as": "AuditOnlineৰ মুকলি আপত্তিৰ উত্তৰ দিয়ক",
+  "theme_id": 8,
+  "indicator_ids": [
+   "T8-accounts-published"
+  ],
+  "delta_indicator": 25,
+  "effort_days": 6,
+  "cost_inr": 0,
+  "owner_role": "secretary",
+  "evidence": "document",
+  "prerequisites": [
+   "A-G02"
+  ],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-G07",
+  "title_en": "Frame tax bye-laws and pass them at the Gaon Sabha",
+  "title_as": "কৰ উপবিধি প্ৰস্তুত কৰি গাঁও সভাত গ্ৰহণ কৰক",
+  "theme_id": 8,
+  "indicator_ids": [
+   "T8-osr-per-household"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 4,
+  "cost_inr": 0,
+  "owner_role": "president",
+  "evidence": "resolution",
+  "prerequisites": [
+   "A-G01"
+  ],
+  "grant_link": "performance"
+ },
+ {
+  "id": "A-G08",
+  "title_en": "Renew hat, ghat and fishery leases on time",
+  "title_as": "হাট, ঘাট আৰু মীনমহালৰ লিজ সময়মতে নবীকৰণ কৰক",
+  "theme_id": 8,
+  "indicator_ids": [
+   "T8-osr-per-household"
+  ],
+  "delta_indicator": 15,
+  "effort_days": 3,
+  "cost_inr": 0,
+  "owner_role": "secretary",
+  "evidence": "document",
+  "prerequisites": [],
+  "grant_link": "performance"
+ },
+ {
+  "id": "A-G09",
+  "title_en": "Publish audited accounts",
+  "title_as": "পৰীক্ষিত হিচাপ প্ৰকাশ কৰক",
+  "theme_id": 8,
+  "indicator_ids": [
+   "T8-accounts-published"
+  ],
+  "delta_indicator": 30,
+  "effort_days": 4,
+  "cost_inr": 0,
+  "owner_role": "secretary",
+  "evidence": "data_entry",
+  "prerequisites": [
+   "A-G02"
+  ],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-M01",
+  "title_en": "Hold a Mahila Sabha before the Gaon Sabha",
+  "title_as": "গাঁও সভাৰ আগতে মহিলা সভা আয়োজন কৰক",
+  "theme_id": 9,
+  "indicator_ids": [
+   "T9-mahila-sabha"
+  ],
+  "delta_indicator": 24,
+  "effort_days": 2,
+  "cost_inr": 500,
+  "owner_role": "president",
+  "evidence": "resolution",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-M02",
+  "title_en": "Support two women-led SHG enterprises with seed capital",
+  "title_as": "দুটা মহিলা-নেতৃত্বৰ স্বসহায়ক গোটৰ উদ্যোগক মূলধন সাহায্য",
+  "theme_id": 9,
+  "indicator_ids": [
+   "T9-women-shg-enterprises"
+  ],
+  "delta_indicator": 25,
+  "effort_days": 8,
+  "cost_inr": 50000,
+  "owner_role": "facilitator",
+  "evidence": "document",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-M03",
+  "title_en": "Form a women's safety committee",
+  "title_as": "মহিলা সুৰক্ষা সমিতি গঠন কৰক",
+  "theme_id": 9,
+  "indicator_ids": [
+   "T9-women-safety"
+  ],
+  "delta_indicator": 24,
+  "effort_days": 2,
+  "cost_inr": 0,
+  "owner_role": "president",
+  "evidence": "resolution",
+  "prerequisites": [],
+  "grant_link": "none"
+ },
+ {
+  "id": "A-M04",
+  "title_en": "Invite women door to door before the Gaon Sabha",
+  "title_as": "গাঁও সভাৰ আগতে ঘৰে ঘৰে মহিলাসকলক নিমন্ত্ৰণ কৰক",
+  "theme_id": 9,
+  "indicator_ids": [
+   "T9-women-attendance"
+  ],
+  "delta_indicator": 20,
+  "effort_days": 2,
+  "cost_inr": 500,
+  "owner_role": "facilitator",
+  "evidence": "photo",
+  "prerequisites": [],
+  "grant_link": "none"
+ }
+]

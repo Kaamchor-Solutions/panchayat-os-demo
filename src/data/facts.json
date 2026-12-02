@@ -1,0 +1,106 @@
+{
+ "_note": "Real figures. Use exactly. Confidence: C = certain, L = likely.",
+ "pai2": {
+  "fy": "2023-24",
+  "released": "2026-04-24",
+  "gradeBands": [
+   {
+    "code": "A+",
+    "label": "Achiever",
+    "min": 90,
+    "max": 100
+   },
+   {
+    "code": "A",
+    "label": "Front Runner",
+    "min": 75,
+    "max": 89.99
+   },
+   {
+    "code": "B",
+    "label": "Performer",
+    "min": 60,
+    "max": 74.99
+   },
+   {
+    "code": "C",
+    "label": "Aspirant",
+    "min": 40,
+    "max": 59.99
+   },
+   {
+    "code": "D",
+    "label": "Beginner",
+    "min": 0,
+    "max": 39.99
+   }
+  ],
+  "assam": {
+   "gps": 2192,
+   "A+": 0,
+   "A": 25,
+   "B": 1209,
+   "C": 884,
+   "D": 74,
+   "confidence": "L (annexure column mapping inferred; counts sum to 2,192)"
+  },
+  "national": {
+   "submitted": 259867,
+   "A+": 0,
+   "A": 3635,
+   "B": 118824,
+   "C": 123719,
+   "D": 13689,
+   "confidence": "C"
+  },
+  "gramSabhaValidationMandatory": true,
+  "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026429858801.pdf"
+ },
+ "assamStructure": {
+  "gaonPanchayats": 2192,
+  "anchalikPanchayats": 182,
+  "zillaParishads": 27,
+  "gpMembersElected2025": 21920,
+  "fc15UntiedInstalment2025_26_crore": 213.9,
+  "sources": [
+   "https://ianslive.in/govt-releases-rs-2139-crore-to-strengthen-rural-local-bodies-in-assam--20260120132351",
+   "https://en.wikipedia.org/wiki/2025_Assam_local_elections"
+  ],
+  "confidence": "C"
+ },
+ "btr": {
+  "villageBody": "Village Council Development Committee (VCDC)",
+  "statutory": false,
+  "approxVCDCs": 420,
+  "approxConfidence": "G (inferred from 420 VCDC secretary posts recruited in 2025)",
+  "source": "https://guineisjrnl.gauhati.ac.in/index.php/guinj/article/download/147/178/1119"
+ },
+ "rules": {
+  "gaonSabhaQuorum": "min(10% of members, 100 voters); adjourned meeting needs no quorum",
+  "gaonSabhaResolution": "majority of members present; method not prescribed; show of hands in practice",
+  "fc16": {
+   "basicPerformanceSplit": "80:20",
+   "tiedShareOfBasic": 0.5,
+   "tiedPurposes": [
+    "sanitation",
+    "solid waste management",
+    "water management"
+   ],
+   "basicGrantConditions": [
+    "provisional accounts published",
+    "audited accounts published",
+    "elections held",
+    "State Finance Commission constituted"
+   ],
+   "performanceGrantOSRPerHousehold": 1200,
+   "untiedCannotPaySalaries": true,
+   "source": "https://www.downtoearth.org.in/amp/story/governance/grants-expanded-under-16th-finance-commission-recommendations-but-gram-panchayats-face-stricter-compliance-requirements"
+  },
+  "gpShareOfHatGhatFisheryLeases": 0.4,
+  "nationalPanchayatAwardIncentiveInr": {
+   "min": 5000000,
+   "max": 50000000
+  },
+  "dpdpSubstantiveDutiesFrom": "2027-05"
+ }
+}

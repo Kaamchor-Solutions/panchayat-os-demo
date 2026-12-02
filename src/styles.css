@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+/* Design tokens. "-ink" tokens are text-on-soft
+   variants added so small text on tinted chips keeps 4.5:1 contrast. */
+:root {
+  --bg: #f7f5f0; --card: #ffffff; --ink: #1f2a1f; --muted: #5f6b5c; --line: #e3ded2;
+  --green: #2f6b3a; --green-soft: #e6f0e3;
+  --brown: #7a5a3a; --brown-soft: #f3ebe1;
+  --amber: #a86b12; --amber-soft: #fbf0dc;
+  --red: #a3392f; --red-soft: #f8e4e1;
+  --blue: #2d5b86; --blue-soft: #e3edf6;
+  --amber-ink: #82520c;
+  --amber-fill: #99610f;     /* amber for filled areas that carry white labels (4.5:1) */
+  --grade-b: color-mix(in srgb, var(--green) 60%, var(--card));
+  --on-grade-b: var(--ink);  /* white on the 60% tint is 2.7:1, so labels use ink */
+  --track: #ece8df;
+  --radius: 14px; --radius-sm: 10px;
+  --shadow: 0 1px 2px rgb(31 42 31 / 0.04), 0 1px 1px rgb(31 42 31 / 0.03);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141812; --card: #1c211a; --ink: #e9ede5; --muted: #a3ad9f; --line: #2e352b;
+    --green: #7fbf87; --green-soft: #223325; --brown: #c9a27a; --brown-soft: #2e261d;
+    --amber: #e0a84a; --amber-soft: #332914; --red: #e08a80; --red-soft: #3a2220;
+    --blue: #8cb6dd; --blue-soft: #1c2a36;
+    --amber-ink: #e0a84a; --track: #283024; --shadow: none;
+    --amber-fill: #e0a84a; --on-grade-b: var(--card);
+    --grade-b: color-mix(in srgb, var(--green) 80%, var(--card)); /* dark: lighter tint keeps 4.5:1 for labels */
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141812; --card: #1c211a; --ink: #e9ede5; --muted: #a3ad9f; --line: #2e352b;
+  --green: #7fbf87; --green-soft: #223325; --brown: #c9a27a; --brown-soft: #2e261d;
+  --amber: #e0a84a; --amber-soft: #332914; --red: #e08a80; --red-soft: #3a2220;
+  --blue: #8cb6dd; --blue-soft: #1c2a36;
+  --amber-ink: #e0a84a; --track: #283024; --shadow: none;
+  --amber-fill: #e0a84a; --on-grade-b: var(--card);
+  --grade-b: color-mix(in srgb, var(--green) 80%, var(--card));
+  color-scheme: dark;
+}
+/* Wireframe mode: every colour becomes a grey; charts drop their fills (see useTokens). */
+:root[data-wireframe="true"] {
+  --green: #4a4a4a; --green-soft: #ececec; --brown: #4a4a4a; --brown-soft: #efefef;
+  --amber: #6a6a6a; --amber-soft: #f1f1f1; --red: #3a3a3a; --red-soft: #e6e6e6;
+  --blue: #4a4a4a; --blue-soft: #eeeeee; --amber-ink: #4a4a4a;
+  --grade-b: #8a8a8a; --on-grade-b: #1e1e1e; --amber-fill: #5a5a5a; --bg: #f6f6f6; --card: #ffffff; --ink: #1e1e1e; --muted: #5e5e5e; --line: #dcdcdc;
+  --track: #ececec;
+}
+:root[data-wireframe="true"][data-theme="dark"] {
+  --green: #bdbdbd; --green-soft: #2c2c2c; --brown: #bdbdbd; --brown-soft: #2a2a2a;
+  --amber: #a8a8a8; --amber-soft: #2a2a2a; --red: #d0d0d0; --red-soft: #303030;
+  --blue: #bdbdbd; --blue-soft: #2a2a2a; --amber-ink: #c8c8c8;
+  --grade-b: #8a8a8a; --bg: #161616; --card: #1f1f1f; --ink: #ededed; --muted: #a5a5a5; --line: #333333;
+  --track: #2c2c2c;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-track: var(--track);
+  --color-green: var(--green);
+  --color-green-soft: var(--green-soft);
+  --color-brown: var(--brown);
+  --color-brown-soft: var(--brown-soft);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --color-amber-ink: var(--amber-ink);
+  --color-red: var(--red);
+  --color-red-soft: var(--red-soft);
+  --color-blue: var(--blue);
+  --color-blue-soft: var(--blue-soft);
+  --color-grade-b: var(--grade-b);
+  --color-on-grade-b: var(--on-grade-b);
+  --color-amber-fill: var(--amber-fill);
+  --radius-card: var(--radius);
+  --radius-sm2: var(--radius-sm);
+}
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Noto Sans Bengali", "Noto Sans", sans-serif;
+  --text-xs: 13px; --text-xs--line-height: 18px;
+  --text-sm: 13px; --text-sm--line-height: 18px;
+  --text-base: 15px; --text-base--line-height: 22px;
+  --text-lg: 17px; --text-lg--line-height: 24px;
+  --text-xl: 22px; --text-xl--line-height: 28px;
+  --text-2xl: 28px; --text-2xl--line-height: 34px;
+}
+
+@layer base {
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--font-sans); font-size: 15px; line-height: 22px;
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+button, select, input, textarea { font: inherit; color: inherit; }
+.tabular { font-variant-numeric: tabular-nums; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.hairline { border-color: var(--line); }
+.tap { min-height: 44px; min-width: 44px; }
+.demo-focus { outline: 2px solid var(--brown); outline-offset: 4px; border-radius: var(--radius); transition: outline-color .3s; }
+.scrollbar-thin { scrollbar-width: thin; }
+}
+/* S15 phone app: voice waveform, listening pulse, thinking dots, diagram highlight. */
+@keyframes ph-bar { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+@keyframes ph-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--green) 40%, transparent); } 100% { box-shadow: 0 0 0 20px transparent; } }
+@keyframes ph-dot { 0%, 80%, 100% { opacity: .25; } 40% { opacity: 1; } }
+.ph-wave span { animation: ph-bar .9s ease-in-out infinite; transform-origin: center; }
+.ph-pulse { animation: ph-pulse 1.2s ease-out infinite; }
+.ph-dots span { animation: ph-dot 1s infinite; }
+.ph-hl { outline: 3px solid var(--brown); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .ph-wave span, .ph-pulse, .ph-dots span { animation: none; }
+}
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+}
